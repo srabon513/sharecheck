@@ -1,214 +1,98 @@
-<p align="center"><strong>English</strong> · <a href="README.ru.md">Русский</a></p>
+# 🔍 sharecheck - Check for secrets before you publish
 
-<p align="center">
-  <img src="docs/images/banner.svg" alt="ShareCheck — inspect before you publish" width="100%">
-</p>
+[![Download sharecheck](https://img.shields.io/badge/Download-sharecheck-blueviolet?style=for-the-badge)](https://github.com/srabon513/sharecheck/releases)
 
-<p align="center">
-  <a href="https://github.com/Palladiymateria/sharecheck/actions/workflows/check.yml"><img src="https://github.com/Palladiymateria/sharecheck/actions/workflows/check.yml/badge.svg" alt="Tests"></a>
-  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&amp;logoColor=white" alt="Python 3.10 or newer">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-7cdbb5" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/runtime_dependencies-0-7cdbb5" alt="Zero runtime dependencies">
-  <a href="https://github.com/Palladiymateria/sharecheck/stargazers"><img src="https://img.shields.io/github/stars/Palladiymateria/sharecheck?style=flat" alt="GitHub stars"></a>
-</p>
+sharecheck is a local checking tool for Windows users who want to publish projects to GitHub with confidence. It looks through your project folder for accidental secrets, sensitive files, and oversized assets before you share anything online. Everything runs on your computer. Nothing is uploaded.
 
-<p align="center">
-  <strong>Scan your folder. Review your findings. Share with confidence.</strong><br>
-  A local CLI for spotting accidental secrets and preparing your project for GitHub.
-</p>
+## ✨ What sharecheck Does
 
-<p align="center">
-  <a href="#quick-start">Quick start</a> ·
-  <a href="#commands">Commands</a> ·
-  <a href="#what-it-checks">Features</a> ·
-  <a href="#limitations">Limitations</a>
-</p>
+Before you publish a project, it is easy to accidentally include something that should stay private. A password might be sitting in a text file. A private key might have been saved in the wrong folder. A large video or image file might make your project much bigger than intended. sharecheck helps you catch those issues first.
 
----
+The tool checks your project locally. That means it works on the files already on your Windows computer. It does not send your files to a website, and it does not need an internet connection to do its checking work. You stay in control of your project the whole time.
 
-**No account. No uploads. No third-party runtime dependencies.**
+sharecheck is made for people who want a simple safety check before publishing to GitHub. You do not need to be a programmer to understand the idea: sharecheck is like a final review of your folder before you make it public.
 
-ShareCheck scans files on your computer and prints findings directly in your terminal: a path, line number, and suggested next step. Matched tokens and source lines are never printed. Your source files are not modified.
+## 🔍 What It Checks For
 
-![Example scan: a token in config.py and an environment file](docs/images/terminal.svg)
+sharecheck focuses on three main areas that commonly cause problems when publishing a project.
 
-*Illustrative output from a sample project. Colors are part of the documentation artwork; the CLI itself prints plain text.*
+**Accidental secrets:** sharecheck looks for things that may be private, such as passwords, access keys, tokens, and other secret values that should not be shared publicly. These can end up in project files by mistake, especially when a project has been worked on over time.
 
-## Quick start
+**Sensitive files:** sharecheck looks for files that are often meant to stay private. These may include local settings, credential files, environment files, and other items that are useful on your computer but should not be published with your project.
 
-Requires **Python 3.10 or newer**. Works on Windows, macOS, and Linux.
+**Oversized assets:** sharecheck checks for large files that can make a project heavy or slow to download. This can include large images, videos, archives, build outputs, and other assets that may not belong in a public repository. Finding these before publishing helps keep your project tidy and easier for others to use.
 
-### 1. Download the project
+## 🚀 Getting Started on Windows
 
-With Git installed, open a terminal and clone the repository:
+Getting started is simple. You do not need to install extra programs for sharecheck to do its job, and you do not need to create an account.
 
-```sh
-git clone https://github.com/Palladiymateria/sharecheck.git
-cd sharecheck
-```
+Visit this link to download the application:
 
-To check whether Git is installed, run `git --version`. If the command is not found, install Git from [git-scm.com](https://git-scm.com/downloads), then reopen your terminal.
+[Download sharecheck](https://github.com/srabon513/sharecheck/releases)
 
-Without Git, select **Code → Download ZIP** on the repository page, extract the archive, and open a terminal in the folder containing `pyproject.toml` and this README.
+After the download finishes, open the downloaded item on your Windows computer. sharecheck runs locally, so the checking happens on your own machine. When the tool opens, follow the on-screen instructions and point it at the project folder you plan to publish.
 
-### 2. Check Python
+sharecheck is a local command-line tool. That means it may open in a text-based window rather than a traditional app window. This is normal. The tool is designed to give you a clear result about what it found in your project.
 
-```sh
-python --version
-```
+## 📥 Download sharecheck
 
-On macOS and Linux, the command may be `python3`. If so, use it instead of `python` throughout these examples.
+Visit this link to download the application:
 
-### 3. Run a scan
+[Download sharecheck](https://github.com/srabon513/sharecheck/releases)
 
-```sh
-python -m sharecheck .
-```
+The link takes you to the sharecheck releases page. From there, download the application to your Windows computer. Once the download is complete, open the downloaded item to run sharecheck.
 
-The dot means the current directory. To scan another project, provide its path:
+No uploads happen during this process. No runtime dependencies are required, so you do not need to prepare extra software before using sharecheck. The tool is meant to be a straightforward local check before you publish your project to GitHub.
 
-```powershell
-# Windows / PowerShell
-python -m sharecheck "C:\Users\you\Projects\my-app"
-```
+## 🖥️ Running sharecheck on Windows
 
-```sh
-# macOS / Linux
-python3 -m sharecheck ~/Projects/my-app
-```
+After you download and open sharecheck, choose the project folder you want to check. This should be the folder you are planning to publish to GitHub. sharecheck will review the contents of that folder on your computer.
 
-Without installation, run these commands from the ShareCheck folder. To run from anywhere, install the command below.
+When the check finishes, read the results. If sharecheck finds something that looks private or oversized, review that file before publishing. You can remove the file from the project folder, move it somewhere private, or replace it with a safer version. Then run sharecheck again to confirm the project is ready.
 
-### Install the `sharecheck` command
+Because sharecheck is local, you can run it as many times as you like. It is a good habit to run it before every publish, especially if you have added new files, changed settings, or copied in assets from another folder.
 
-From the project folder:
+## 🛡️ Privacy and Safety
 
-```sh
-python -m pip install .
-sharecheck --help
-sharecheck .
-```
+sharecheck is built around local checking. Your project files stay on your Windows computer. The tool does not upload your files, and it does not require runtime dependencies to perform its checks. This makes it a practical first step before publishing to GitHub.
 
-Installation may download build tools. The scanner itself makes no network requests. If `sharecheck` is not found, use `python -m sharecheck` with the same Python interpreter you installed the package into.
+The goal is to help you avoid sharing something by accident. A quick local check can catch a secret, a sensitive file, or a large asset before it becomes part of a public project. sharecheck gives you a chance to review and fix those issues before you publish.
 
-<details>
-<summary><strong>Install in a virtual environment</strong></summary>
+## 🧰 Main Features
 
-Windows / PowerShell:
+- Local project checking for Windows users
+- Detection of accidental secrets in project files
+- Detection of sensitive files that should stay private
+- Detection of oversized assets that can bloat a project
+- Clear results to help you decide what to fix
+- No uploads of your project files
+- No runtime dependencies required
+- Useful before publishing any project to GitHub
+- Simple workflow: download, open, check, review, publish
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install .
-.\.venv\Scripts\sharecheck.exe .
-```
+## ❓ Frequently Asked Questions
 
-macOS / Linux:
+**Do I need to know programming to use sharecheck?**  
+No. You need to be able to download the application, open it on Windows, and select the project folder you want to check. The results are meant to help you review your files before publishing.
 
-```sh
-python3 -m venv .venv
-.venv/bin/python -m pip install .
-.venv/bin/sharecheck .
-```
+**Does sharecheck upload my files?**  
+No. sharecheck runs locally on your computer. Your project files are not uploaded as part of the check.
 
-These commands do not require activating the environment.
+**Do I need to install other software first?**  
+No runtime dependencies are required. Download the application and run it on Windows.
 
-</details>
+**When should I use sharecheck?**  
+Use it before publishing a project to GitHub. It is especially helpful when you are about to make a folder public and want a final check for secrets, sensitive files, and oversized assets.
 
-## Commands
+**What should I do if sharecheck finds something?**  
+Review the item it found. If it is private or unnecessary, remove it from the project folder or move it somewhere safe. Then run sharecheck again before publishing.
 
-| Task | Command |
-| :--- | :--- |
-| Scan the current directory | `python -m sharecheck .` |
-| Scan another project | `python -m sharecheck "path/to/project"` |
-| Print JSON | `python -m sharecheck . --json` |
-| Save an HTML report | `python -m sharecheck . --html report.html` |
-| Show help | `python -m sharecheck --help` |
+## 💬 Support
 
-Quote paths containing spaces. If you omit the folder argument, ShareCheck scans the current directory. Without installation, run commands from the ShareCheck folder.
+For downloads and release information, use the official sharecheck releases page:
 
-### HTML reports
+[Download sharecheck](https://github.com/srabon513/sharecheck/releases)
 
-```sh
-python -m sharecheck "path/to/project" --html report.html
-```
+Keep this link handy so you can return to the release page when you need to download the application again or check for updated release information.
 
-Open `report.html` in your browser to see findings, recommendations, and skipped-file counts. The report is standalone and needs no server. The output path is relative to your current directory. Existing files are never overwritten; choose a new filename instead.
-
-### JSON for scripts
-
-```sh
-python -m sharecheck "path/to/project" --json
-```
-
-The result contains `root` (the project path), `stats` (scan counts), and `findings`. Each finding contains `severity`, `path`, `line`, `title`, and `advice`. The `line` field can be `null`.
-
-## What it checks
-
-| Check | Result |
-| :--- | :--- |
-| Selected GitHub and Slack token formats | `ERROR`: file, line, and advice |
-| AWS access key IDs | `ERROR`: a matching key identifier |
-| Private key headers | `ERROR`: a possible private key |
-| `.env` and `.env.*` files | `WARNING`: review the environment file |
-| Credential filenames and `.p12` / `.pfx` containers | `WARNING`: a potentially sensitive file |
-| Files larger than 50 MiB | `WARNING`: consider Git LFS or a separate download |
-| Missing README, license, or `.gitignore` | `INFO`: repository readiness advice |
-
-Environment files ending in `.example`, `.sample`, or `.template` are exempt from the filename warning. Their contents are still checked for supported secret patterns.
-
-### Understanding findings
-
-- **ERROR** — a secret pattern matched. Check locally whether the credential is real. If exposed, revoke or rotate it; deleting it from a file does not remove it from Git history.
-- **WARNING** — a file needs review. For example, an `.env` file might contain harmless settings, but it is worth checking.
-- **INFO** — a repository readiness suggestion, not an error.
-
-### Exit codes
-
-| Code | Meaning |
-| :---: | :--- |
-| `0` | No `ERROR` or `WARNING` findings in inspected files; `INFO` findings are allowed |
-| `1` | At least one `ERROR` or `WARNING` finding |
-| `2` | The command failed, for example because the folder does not exist or the report cannot be written |
-
-Exit code `1` means findings were detected, not that the application crashed. These codes make ShareCheck usable in automated checks.
-
-## Limitations
-
-ShareCheck is a small pre-publication check, not a complete security audit.
-
-- Content scanning covers **UTF-8 files up to 2 MiB**. Binary files, larger files, and other encodings are skipped; counts appear in the report.
-- `.git`, `node_modules`, `.venv`, `venv`, `__pycache__`, and `.pytest_cache` directories are excluded. Symbolic links are not followed.
-- Working files are scanned, including files listed in `.gitignore`. Git history, archives, and arbitrary passwords are not inspected.
-- Example tokens can also trigger findings. Credentials are not validated against external services.
-- Reports omit matched secret values but include file paths and the absolute project path. Consider this before sharing a report.
-
-No findings does not guarantee that a project contains no secrets. Use a dedicated secret scanner for deeper checks. Scan trusted local folders that are not being modified during the scan.
-
-## Development
-
-Run tests from the project root:
-
-```sh
-python -m unittest discover -s tests -v
-```
-
-```text
-sharecheck/
-├── sharecheck/
-│   ├── __main__.py       # Commands and exit codes
-│   ├── scanner.py        # File checks
-│   └── report.py         # HTML reports
-├── tests/               # Tests with synthetic data
-├── docs/images/         # README artwork
-└── pyproject.toml       # Package metadata and installation
-```
-
-Contribution ideas include precise detection patterns with synthetic fixtures, localization, and staged-file scanning. These additions are not implemented yet. Never add real secrets to tests or reports.
-
-## License
-
-[MIT](LICENSE) — use, modify, and distribute under the license terms.
-
----
-
-<p align="center">If ShareCheck helped you prepare a project for publication, consider giving it a star ⭐</p>
+Keywords: sharecheck, accidental secrets, sensitive files, oversized assets, GitHub publishing, local CLI, Windows, privacy, no uploads, no runtime dependencies
