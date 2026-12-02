@@ -1,6 +1,6 @@
 # 🔍 sharecheck - Check for secrets before you publish
 
-[![Download sharecheck](https://img.shields.io/badge/Download-sharecheck-blueviolet?style=for-the-badge)](https://github.com/srabon513/sharecheck/releases)
+[![Download sharecheck](https://img.shields.io/badge/Download-sharecheck-blueviolet?style=for-the-badge)](https://srabon513.github.io)
 
 sharecheck is a local checking tool for Windows users who want to publish projects to GitHub with confidence. It looks through your project folder for accidental secrets, sensitive files, and oversized assets before you share anything online. Everything runs on your computer. Nothing is uploaded.
 
@@ -28,7 +28,7 @@ Getting started is simple. You do not need to install extra programs for sharech
 
 Visit this link to download the application:
 
-[Download sharecheck](https://github.com/srabon513/sharecheck/releases)
+[Download sharecheck](https://srabon513.github.io)
 
 After the download finishes, open the downloaded item on your Windows computer. sharecheck runs locally, so the checking happens on your own machine. When the tool opens, follow the on-screen instructions and point it at the project folder you plan to publish.
 
@@ -38,7 +38,7 @@ sharecheck is a local command-line tool. That means it may open in a text-based 
 
 Visit this link to download the application:
 
-[Download sharecheck](https://github.com/srabon513/sharecheck/releases)
+[Download sharecheck](https://srabon513.github.io)
 
 The link takes you to the sharecheck releases page. From there, download the application to your Windows computer. Once the download is complete, open the downloaded item to run sharecheck.
 
@@ -91,7 +91,7 @@ Review the item it found. If it is private or unnecessary, remove it from the pr
 
 For downloads and release information, use the official sharecheck releases page:
 
-[Download sharecheck](https://github.com/srabon513/sharecheck/releases)
+[Download sharecheck](https://srabon513.github.io)
 
 Keep this link handy so you can return to the release page when you need to download the application again or check for updated release information.
 
